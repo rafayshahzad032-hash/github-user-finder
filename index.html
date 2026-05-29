@@ -1,0 +1,103 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>GitHub User Finder</title>
+
+  <link rel="stylesheet" href="style.css" />
+
+  <link
+    rel="stylesheet"
+    href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css"
+  />
+</head>
+
+<body>
+
+  <div class="container">
+
+    <div class="card">
+
+      <h1>GitHub User Finder</h1>
+
+      <div class="search">
+
+        <input
+          type="text"
+          id="searchInput"
+          placeholder="Enter GitHub username"
+        />
+
+        <button id="searchBtn">
+          <i class="fa-solid fa-magnifying-glass"></i>
+        </button>
+
+      </div>
+
+      <div class="error" id="error">
+        User not found
+      </div>
+
+      <div class="profile" id="profile">
+
+        <img id="avatar" src="" alt="Avatar" />
+
+        <h2 id="name">Name</h2>
+
+        <p id="username">@username</p>
+
+        <p id="bio">Bio</p>
+
+        <div class="stats">
+
+          <div class="stat">
+            <h3 id="repos">0</h3>
+            <p>Repos</p>
+          </div>
+
+          <div class="stat">
+            <h3 id="followers">0</h3>
+            <p>Followers</p>
+          </div>
+
+          <div class="stat">
+            <h3 id="following">0</h3>
+            <p>Following</p>
+          </div>
+
+        </div>
+
+        <div class="info">
+
+          <p>
+            <i class="fa-solid fa-location-dot"></i>
+            <span id="location">Not Available</span>
+          </p>
+
+          <p>
+            <i class="fa-solid fa-building"></i>
+            <span id="company">Not Available</span>
+          </p>
+
+          <p>
+            <i class="fa-solid fa-link"></i>
+            <a id="profileLink" href="#" target="_blank">
+              View GitHub Profile
+            </a>
+          </p>
+
+        </div>
+
+      </div>
+
+    </div>
+
+  </div>
+
+  <script src="script.js"></script>
+
+</body>
+</html>
+```
